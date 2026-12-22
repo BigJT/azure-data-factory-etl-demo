@@ -22,3 +22,9 @@ SelectedNetRoute          : DestinationPrefix: 0.0.0.0/0
 RouteDiagnosticsSucceeded : True
 
 PS D:\project\cc-scratch\Claude-Code-Projects\ch02>
+
+Resolve-DnsName api.ga.internal.dev.roversafe.com
+
+Test-NetConnection api.ga.internal.dev.roversafe.com -Port 443
+
+curl.exe -iv --noproxy "*" --connect-timeout 10 https://api.ga.internal.dev.roversafe.com/engage-admin
